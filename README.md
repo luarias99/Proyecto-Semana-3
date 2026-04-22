@@ -1,16 +1,37 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Tarea – Semana 3: Panel de Usuarios con Autenticación Simulada
+Objetivo: Aplicar React Router, Context API, comunicación entre componentes y Lifting State Up.
+Descripción: Crear una aplicación tipo dashboard con login simulado, navegación protegida y
+manejo de usuarios.
+Requisitos:
+1. Login simulado usando Context API.
+2. Rutas: /login, /dashboard, /users, /profile.
+3. Rutas protegidas con ProtectedRoute.
+4. Lista de usuarios desde API.
+5. Mostrar usuario logueado en navbar.
+Esqueleto de Código:
+AuthContext.jsx:
+function login(username) {
+// TODO
+}
+function logout() {
+// TODO
+}
+ProtectedRoute.jsx:
+if (!user) {
+// TODO: redirigir a /login
+}
+Login.jsx:
+function handleLogin(e) {
+e.preventDefault();
+// TODO: login + navigate
+}
+Users.jsx:
+useEffect(() => {
+// TODO: fetch users
+}, []);
+UserCard.jsx:
+<div>
+{/* TODO: mostrar datos */}
+</div>
+Entrega:
+Subir a GitHub con README.
